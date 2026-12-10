@@ -4,6 +4,18 @@ Code for the paper **"Statistical Analysis and Calibrated Ensemble Classificatio
 
 The project combines statistical analysis of a student survey with a calibrated stacking ensemble that predicts high financial anxiety. The focus is on trustworthy probabilities: every base model is calibrated, so the predicted risk can be read as a real likelihood, not only a label.
 
+## Figures
+
+Figures from the accepted IEEE ICMLANT 2026 paper.
+
+![Stacking architecture](figures/fig3_stacking_architecture.jpg)
+**Fig. 3** Calibrated multi-seed stacking architecture with training-only SMOTE
+
+| | |
+|---|---|
+| ![ROC](figures/fig4a_roc.jpg) **Fig. 4a** Held-out ROC curves | ![PR](figures/fig4b_precision_recall.jpg) **Fig. 4b** Precision–recall curves |
+| ![Confusion matrix](figures/fig5a_confusion_matrix.jpg) **Fig. 5a** Ensemble confusion matrix | ![Calibration](figures/fig5b_calibration.jpg) **Fig. 5b** Probability calibration |
+
 ## Method
 
 1. Survey responses converted from Likert text to numbers
@@ -20,6 +32,7 @@ The project combines statistical analysis of a student survey with a calibrated 
 financial-anxiety-calibrated-stacking/
 ├── notebooks/
 │   └── Financial_Anxiety_Calibrated_Stacking.ipynb   full pipeline, runs top to bottom
+├── figures/                       figures from the paper
 ├── requirements.txt
 └── README.md
 ```
