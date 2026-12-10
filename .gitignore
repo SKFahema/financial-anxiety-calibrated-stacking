@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Data and outputs (not shared: patient / survey data)
+data/
+outputs*/
+*.csv
+*.xlsx
+*.npz
+*.pt
+*.keras
+*.h5
+.DS_Store
